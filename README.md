@@ -1,2 +1,3 @@
 # Evangelho-puro-e-verdadeiro.
-Arrependam pois e chegado o reino.
+Arrependan- se pois é chegado o reino.
+Tiago 4:8 aproximen-se de Duas e ele aproximara de vocês.
